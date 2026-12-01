@@ -158,7 +158,7 @@ Cybersec\
   support.
 ## Screenshots
 
-![PhishLab Analysis](AI assessment and verdict.png)
+![PhishLab Analysis](screenshots/AI assessment and verdict.png)
 
-![Email Header Analysis](phishlab analysis.png)
+![Email Header Analysis](screenshots/phishlab analysis.png)
 
