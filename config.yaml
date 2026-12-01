@@ -1,0 +1,24 @@
+# PhishLab configuration
+# Everything runs locally. Edit values here; secrets can also come from env vars.
+
+ai:
+  enabled: true
+  provider: ollama
+  ollama_url: http://localhost:11434
+  model: llama3.2          # run: ollama pull llama3.2
+  timeout_seconds: 90
+  temperature: 0
+
+virustotal:
+  enabled: false           # optional hash reputation lookup (no file upload, no detonation)
+  api_key: ""              # or set env var PHISHLAB_VT_API_KEY
+
+scoring:
+  suspicious_threshold: 35 # final risk (0-100) at/above this = SUSPICIOUS
+  malicious_threshold: 70  # final risk (0-100) at/above this = MALICIOUS
+  ai_weight: 0.4           # blend: final = (1-w)*rule_risk + w*ai_risk
+
+output:
+  dir: output
+  color: true
+  body_chars_for_ai: 4000  # how much body text to send to the model
