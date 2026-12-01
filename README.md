@@ -158,6 +158,8 @@ Cybersec\
   support.
 ## Screenshots
 
-[![AI Assessment and Verdict](screenshots/AI%20assessment%20and%20verdict.jpg)](screenshots/AI%20assessment%20and%20verdict.jpg)
+### PhishLab Analysis
+[![PhishLab Analysis](screenshots/phishlab-analysis.jpg)](screenshots/phishlab-analysis.jpg)
 
-[![PhishLab Analysis](screenshots/PhishLab%20Analysis.jpg)](screenshots/PhishLab%20Analysis.jpg)
+### AI Assessment and Verdict
+[![AI Assessment and Verdict](screenshots/ai-assessment-verdict.jpg)](screenshots/ai-assessment-verdict.jpg)
