@@ -5,8 +5,7 @@ message, inspects the headers, links, and attachments, runs a local AI
 red-flag pass, and prints a verdict: **BENIGN / SUSPICIOUS / MALICIOUS** with
 the reasons behind it.
 
-Everything runs on your laptop. Nothing is uploaded, nothing is executed, and
-no attachment is ever opened or detonated.
+PhishLab performs email parsing, header inspection, attachment metadata analysis, and AI-assisted triage locally on your laptop. Email files and attachments are not uploaded or executed. If the optional VirusTotal hash-reputation feature is enabled, attachment hashes are sent to VirusTotal for lookup.
 
 ## What it checks
 
@@ -42,26 +41,46 @@ produces a full rule-based verdict.
 
 ## Usage
 
-```powershell
-# Analyze one email
-python analyze.py samples\phishing_example.eml
 
-# Analyze every .eml in a folder
-python analyze.py samples\
+## Usage
 
-# Rule-based only, skip the AI pass
-python analyze.py samples\phishing_example.eml --no-ai
+### Analyze a single email
 
-# Pick a different Ollama model for this run
+```bash
+python analyze.py samples/phishing_example.eml
+```
+
+### Analyze all emails in a folder
+
+```bash
+python analyze.py samples/
+```
+
+### Run without AI
+
+```bash
+python analyze.py samples/phishing_example.eml --no-ai
+```
+
+### Use a different Ollama model
+
+```bash
 python analyze.py mail.eml --model llama3.1
+```
 
-# Write JSON only (no console report)
+### Generate JSON output only
+
+```bash
 python analyze.py mail.eml --json-only
 ```
 
-Each run writes a timestamped JSON report to `output\`. The process exit code
-reflects the worst verdict: `0` benign, `1` suspicious, `2` malicious - handy
-for scripting.
+Each run writes a timestamped JSON report to `output/`.
+
+The process exit code reflects the worst verdict:
+
+- `0` — BENIGN
+- `1` — SUSPICIOUS
+- `2` — MALICIOUS
 
 ## Try it
 
