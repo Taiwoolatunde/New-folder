@@ -41,9 +41,6 @@ produces a full rule-based verdict.
 
 ## Usage
 
-
-## Usage
-
 ### Analyze a single email
 
 ```bash
