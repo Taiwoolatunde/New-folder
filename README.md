@@ -140,3 +140,9 @@ Cybersec\
   as "cannot confirm," not "safe."
 - This is a learning/triage lab, not a mail gateway. Treat verdicts as decision
   support.
+## Screenshots
+
+![PhishLab Analysis](AI assessment and verdict.png)
+
+![Email Header Analysis](phishlab analysis.png)
+
